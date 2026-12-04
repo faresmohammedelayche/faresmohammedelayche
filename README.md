@@ -11,7 +11,7 @@ Building software, exploring intelligent technologies, and turning ideas into pr
 </div>
 
 <p align="center">
-  <img src="assets/profile-banner.png" width="100%" alt="Technology and AI banner" />
+  <img src="assets/profile-banner.png.png" width="100%" alt="Technology and AI banner" />
 </p>
 
 ---
