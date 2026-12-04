@@ -111,15 +111,25 @@ More projects and detailed documentation will be added as I build and publish th
 
 ---
 
+
+
 ## GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faresmohammedelayche&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" />
+<img src="https://github-readme-stats.vercel.app/api?username=faresmohammedelayche&show_icons=true&theme=tokyonight&hide_border=true" height="180" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faresmohammedelayche&layout=compact&hide_border=true&theme=transparent" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=faresmohammedelayche&layout=compact&theme=tokyonight&hide_border=true" height="180" alt="Top Languages" />
 
 </div>
+
+
+### Contribution Activity
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=faresmohammedelayche&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+
+</div>
+
 
 ---
 
